@@ -1,0 +1,37 @@
+{
+    "name": "Multiservicios Express",
+    "short_name": "Multiservicios Express",
+    "description": "Multiservicios Express",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "lang": "es-MX",
+    "background_color": "#2B2B2B",
+    "theme_color": "#F0DB4F",
+    "icons": [
+      {
+        "src": "/icons/192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/icons/144x144.png",
+        "sizes": "144x144",
+        "type": "image/png"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "/icons/640x480.png",
+        "type": "image/png",
+        "sizes": "640x480"
+      },
+      {
+        "src": "/icons/1280x720.png",
+        "type": "image/png",
+        "sizes": "1280x720",
+        "form_factor": "wide"
+      }
+    ]
+  }
+  
